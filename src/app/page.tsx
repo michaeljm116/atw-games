@@ -37,7 +37,7 @@ export default function Home() {
             engine — no Unreal, no Unity, every pixel ours. Tactical grid combat,
             QTE strikes, and demon bees with minds of their own.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+          <div className="relative left-1/2 flex w-[min(64rem,calc(100vw-2rem))] -translate-x-1/2 flex-col flex-wrap items-center justify-center gap-4 sm:flex-row">
             <a
               href="https://store.steampowered.com/app/4642030/Bee_Killings_Inn"
               target="_blank"
@@ -72,6 +72,12 @@ export default function Home() {
                 Subscribe
               </button>
             </form>
+            <Link
+              href="/press"
+              className="inline-flex items-center gap-2 px-6 py-4 border border-zinc-600 hover:border-amber-500 text-zinc-200 hover:text-amber-400 font-semibold rounded-lg transition-all duration-200 whitespace-nowrap"
+            >
+              Press Kit
+            </Link>
           </div>
         </div>
         <div className="absolute bottom-8 animate-bounce">
