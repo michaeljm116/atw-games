@@ -206,7 +206,7 @@ export default function PressPage() {
           </p>
           <div className="relative aspect-video rounded-lg overflow-hidden border border-zinc-800 bg-zinc-900">
             <iframe
-              src="https://www.youtube.com/embed/5ChFvbfRCN8"
+              src="https://www.youtube.com/embed/yl31_XJhRmM"
               title="Bee Killings Inn Trailer"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               allowFullScreen
