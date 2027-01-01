@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 const screenshots = [
   { src: "/screenshots/ss.png", alt: "Battle on the grid: bees lined up near potted plants and a chest, with the turn order bar and HP hearts" },
@@ -325,6 +326,9 @@ export default function Home() {
             >
               X / Twitter
             </a>
+            <Link href="/press" className="hover:text-zinc-300 transition-colors">
+              Press
+            </Link>
           </div>
         </div>
         <p className="text-center text-xs text-zinc-700 mt-8">
