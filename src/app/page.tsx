@@ -2,12 +2,12 @@ import Image from "next/image";
 import Link from "next/link";
 
 const screenshots = [
-  { src: "/screenshots/ss.png", alt: "Bee Killings Inn screenshot" },
-  { src: "/screenshots/ss1.png", alt: "Bee Killings Inn screenshot 1" },
-  { src: "/screenshots/ss2.png", alt: "Bee Killings Inn screenshot 2" },
-  { src: "/screenshots/ss3.png", alt: "Bee Killings Inn screenshot 3" },
-  { src: "/screenshots/ss4.png", alt: "Bee Killings Inn screenshot 4" },
-  { src: "/screenshots/ss5.png", alt: "Bee Killings Inn screenshot 5" },
+  { src: "/screenshots/ss.png", alt: "Battle on the grid: bees lined up near potted plants and a chest, with the turn order bar and HP hearts" },
+  { src: "/screenshots/ss1.png", alt: "Exploring the main floor of the inn on a red carpet under a spotlight" },
+  { src: "/screenshots/ss2.png", alt: "A bee flashes red from a hit, seen from a low angle in a battle room" },
+  { src: "/screenshots/ss3.png", alt: "The inn hallway outside SixthRoom, with Tutorial and Boss doors and Boss Keys 2/3" },
+  { src: "/screenshots/ss4.png", alt: "Dodge prompt as a bee strikes, with DOOODGE in orange and a big arrow" },
+  { src: "/screenshots/ss5.png", alt: "Dramatic low-angle shot of a striped bee in a high-contrast room" },
 ];
 
 export default function Home() {
@@ -18,10 +18,10 @@ export default function Home() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-amber-900/20 via-transparent to-transparent pointer-events-none" />
         <div className="relative z-10 max-w-3xl mx-auto">
           <Image
-            src="/SteamMainCapsule-01.png"
+            src="/SteamMainCapsule_v4.png"
             alt="Bee Killings Inn"
-            width={460}
-            height={215}
+            width={616}
+            height={353}
             className="mx-auto mb-8 rounded-lg shadow-2xl shadow-amber-900/30"
             priority
           />
@@ -32,9 +32,10 @@ export default function Home() {
             Bee Killings Inn
           </h1>
           <p className="text-lg sm:text-xl text-zinc-300 mb-10 max-w-xl mx-auto leading-relaxed">
-            A top-down 3D turn-based grid strategy RPG. Fight demon-possessed
-            bees in an old church turned inn. Custom raytraced visuals. Tactical
-            combat. QTE action.
+            A possessed hive lurks beneath an old church-turned-inn. Enter a
+            top-down turn-based strategy RPG built on a custom Vulkan raytraced
+            engine — no Unreal, no Unity, every pixel ours. Tactical grid combat,
+            QTE strikes, and demon bees with minds of their own.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <a
@@ -87,17 +88,17 @@ export default function Home() {
             Trailer
           </h2>
           <p className="text-zinc-400 text-center mb-12 max-w-lg mx-auto">
-            Gameplay captured from the raytraced Vulkan engine.
+            Pure gameplay — custom Vulkan raytraced engine, tactical turn-based
+            combat, and a church full of possessed bees.
           </p>
           <div className="relative aspect-video rounded-lg overflow-hidden border border-zinc-800 bg-zinc-900">
-            <video
-              controls
-              playsInline
-              poster="/SteamMainCapsule-01.png"
+            <iframe
+              src="https://www.youtube.com/embed/fIxccpNGqoA"
+              title="Bee Killings Inn Trailer"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
               className="w-full h-full"
-            >
-              <source src="/trailer.mp4" type="video/mp4" />
-            </video>
+            ></iframe>
           </div>
         </div>
       </section>
@@ -234,11 +235,14 @@ export default function Home() {
       <section className="py-24 px-4 bg-gradient-to-b from-zinc-950 to-black text-center">
         <div className="max-w-2xl mx-auto">
           <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-            Ready to Fight Some Bees?
+            Wishlist Now — Launch Day Matters
           </h2>
-          <p className="text-zinc-400 mb-10 text-lg">
-            Wishlist on Steam to get notified at launch. Join the email list for
-            dev updates, demos, and behind-the-scenes.
+          <p className="text-zinc-400 mb-2 text-lg">
+            Every wishlist helps us rank higher on Steam and reach more players.
+          </p>
+          <p className="text-amber-400/80 mb-10 text-base">
+            Add to your wishlist, join the mailing list, and follow along as we
+            build a custom-engine indie game from scratch.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <a
