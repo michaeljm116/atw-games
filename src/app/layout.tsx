@@ -11,12 +11,12 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://atwgames.com"),
   title: "Bee Killings Inn — Tactical Turn-Based Strategy RPG",
   description:
-    "A top-down 3D turn-based grid strategy RPG built with a custom Vulkan raytraced engine. Fight demon-possessed bees in an old church turned inn.",
+    "A possessed hive lurks beneath an old church-turned-inn. Tactical turn-based grid combat, QTE action, a custom Vulkan raytraced engine — no Unreal, no Unity. Wishlist now on Steam.",
   openGraph: {
     title: "Bee Killings Inn",
     description:
-      "Top-down 3D turn-based grid strategy RPG. Custom Vulkan raytraced engine. Fight demon bees.",
-    images: ["/SteamMainCapsule-01.png"],
+      "Tactical turn-based strategy RPG. Custom Vulkan raytraced engine. Fight possessed demon bees. Wishlist on Steam.",
+    images: ["/SteamMainCapsule_v4.png"],
   },
 };
 
